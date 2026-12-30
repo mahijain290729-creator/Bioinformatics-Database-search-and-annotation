@@ -1,0 +1,271 @@
+RID: KA7026H4014	
+Job Title:NP_000509:hemoglobin subunit beta [Homo sapiens]				
+Program: BLASTP 
+Database: swissprot Non-redundant UniProtKB/SwissProt sequences
+Query #1: hemoglobin subunit beta [Homo sapiens] Query ID: ref|NP_000509.1 Length: 147
+
+Sequences producing significant alignments:
+                                                                  Scientific      Common                     Max    Total Query   E    Per.   Acc.                        
+Description                                                       Name            Name            Taxid      Score  Score cover Value  Ident  Len        Accession        
+RecName: Full=Hemoglobin subunit beta; AltName:...                Homo sapiens    human           9606       301    301   100%  6e-106 100.00 147        P68871.2         
+RecName: Full=Hemoglobin subunit beta; AltName:...                Gorilla gori... western lowl... 9595       300    300   100%  2e-105 99.32  147        P02024.2         
+RecName: Full=Hemoglobin subunit beta; AltName:...                Hylobates lar   common gibbon   9580       294    294   99%   3e-103 98.63  146        P02025.1         
+RecName: Full=Hemoglobin subunit beta; AltName:...                Semnopithecu... Hanuman langur  88029      291    291   99%   2e-102 97.26  146        P02032.1         
+RecName: Full=Hemoglobin subunit beta; AltName:...                Colobus poly... king colobus    9572       291    291   100%  4e-102 95.92  147        P19885.2         
+RecName: Full=Hemoglobin subunit beta; AltName:...                Ateles paniscus red-faced bl... 9510       290    290   100%  2e-101 95.92  147        Q6WN22.3         
+RecName: Full=Hemoglobin subunit beta; AltName:...                Ateles geoff... black-handed... 9509       289    289   100%  3e-101 95.92  147        P68232.2         
+RecName: Full=Hemoglobin subunit beta; AltName:...                Macaca fusca... Japanese mac... 9543       289    289   100%  3e-101 95.24  147        P68222.2         
+RecName: Full=Hemoglobin subunit beta; AltName:...                Pithecia pit... white-faced ... 43777      289    289   100%  3e-101 95.92  147        Q6WN27.3         
+RecName: Full=Hemoglobin subunit beta; AltName:...                Lagothrix la... brown woolly... 9519       289    289   100%  3e-101 95.92  147        Q6WN25.3         
+
+
+Alignments:
+
+>RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; AltName: Full=Hemoglobin beta chain; Contains: RecName: Full=LVV-hemorphin-7; Contains: RecName: Full=Spinorphin [Homo sapiens]
+Sequence ID: P68871.2 Length: 147
+>RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; AltName: Full=Hemoglobin beta chain [Pan paniscus]
+Sequence ID: P68872.2 Length: 147
+>RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; AltName: Full=Hemoglobin beta chain [Pan troglodytes]
+Sequence ID: P68873.2 Length: 147 
+Range 1: 1 to 147
+
+Score:301 bits(770), Expect:6e-106, 
+Method:Compositional matrix adjust., 
+Identities:147/147(100%), Positives:147/147(100%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK
+Sbjct  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+
+
+
+
+>RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; AltName: Full=Hemoglobin beta chain [Gorilla gorilla gorilla]
+Sequence ID: P02024.2 Length: 147
+Range 1: 1 to 147
+
+Score:300 bits(767), Expect:2e-105, 
+Method:Compositional matrix adjust., 
+Identities:146/147(99%), Positives:147/147(100%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK
+Sbjct  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENF+LLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFKLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+
+
+
+
+>RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; AltName: Full=Hemoglobin beta chain [Hylobates lar]
+Sequence ID: P02025.1 Length: 146
+Range 1: 1 to 146
+
+Score:294 bits(752), Expect:3e-103, 
+Method:Compositional matrix adjust., 
+Identities:144/146(99%), Positives:144/146(98%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV
+Sbjct  1    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVLGAFSDGLAHLDNLKGTFA LSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK
+Sbjct  61   KAHGKKVLGAFSDGLAHLDNLKGTFAQLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTP VQAAYQKVVAGVANALAHKYH
+Sbjct  121  EFTPQVQAAYQKVVAGVANALAHKYH  146
+
+
+
+
+>RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; AltName: Full=Hemoglobin beta chain [Semnopithecus entellus]
+Sequence ID: P02032.1 Length: 146
+Range 1: 1 to 146
+
+Score:291 bits(746), Expect:2e-102, 
+Method:Compositional matrix adjust., 
+Identities:142/146(97%), Positives:144/146(98%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            VHLTPEEK+AVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLS+PDAVMGNPKV
+Sbjct  1    VHLTPEEKAAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSSPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVLGAFSDGLAHLDNLKGTFA LSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK
+Sbjct  61   KAHGKKVLGAFSDGLAHLDNLKGTFAQLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTP VQAAYQKVVAGVANALAHKYH
+Sbjct  121  EFTPQVQAAYQKVVAGVANALAHKYH  146
+
+
+
+
+>RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; AltName: Full=Hemoglobin beta chain [Colobus polykomos]
+Sequence ID: P19885.2 Length: 147
+Range 1: 1 to 147
+
+Score:291 bits(745), Expect:4e-102, 
+Method:Compositional matrix adjust., 
+Identities:141/147(96%), Positives:145/147(98%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLTP+EK+AVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLS+PDAVMGNPK
+Sbjct  1    MVHLTPDEKAAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSSPDAVMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGLAHLDNLKGTFA LSELHCDKLHVDPENF+LLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLGAFSDGLAHLDNLKGTFAQLSELHCDKLHVDPENFKLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPQVQAAYQKVVAGVANALAHKYH  147
+
+
+
+
+>RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; AltName: Full=Hemoglobin beta chain [Ateles paniscus]
+Sequence ID: Q6WN22.3 Length: 147
+Range 1: 1 to 147
+
+Score:290 bits(741), Expect:2e-101, 
+Method:Compositional matrix adjust., 
+Identities:141/147(96%), Positives:143/147(97%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLT EEKSAVT LWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLS+PDAVMGNPK
+Sbjct  1    MVHLTGEEKSAVTTLWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSSPDAVMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGLAHLDNLKGTFA LSELHCDKLHVDPENFRLLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLGAFSDGLAHLDNLKGTFAQLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP +QAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPQLQAAYQKVVAGVANALAHKYH  147
+
+
+
+
+>RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; AltName: Full=Hemoglobin beta chain [Ateles geoffroyi]
+Sequence ID: P68232.2 Length: 147
+>RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; AltName: Full=Hemoglobin beta chain [Ateles belzebuth]
+Sequence ID: P68234.2 Length: 147 
+Range 1: 1 to 147
+
+Score:289 bits(740), Expect:3e-101, 
+Method:Compositional matrix adjust., 
+Identities:141/147(96%), Positives:143/147(97%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLT EEK+AVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVM NPK
+Sbjct  1    MVHLTGEEKAAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMSNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGLAHLDNLKGTFA LSELHCDKLHVDPENFRLLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLGAFSDGLAHLDNLKGTFAQLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP +QAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPQLQAAYQKVVAGVANALAHKYH  147
+
+
+
+
+>RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; AltName: Full=Hemoglobin beta chain [Macaca fuscata fuscata]
+Sequence ID: P68222.2 Length: 147
+>RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; AltName: Full=Hemoglobin beta chain [Macaca fascicularis]
+Sequence ID: P68223.2 Length: 147
+>RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; AltName: Full=Hemoglobin beta chain [Macaca arctoides]
+Sequence ID: P68224.2 Length: 147
+>RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; AltName: Full=Hemoglobin beta chain [Macaca nemestrina]
+Sequence ID: P68225.2 Length: 147 
+Range 1: 1 to 147
+
+Score:289 bits(739), Expect:3e-101, 
+Method:Compositional matrix adjust., 
+Identities:140/147(95%), Positives:143/147(97%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLTPEEK+AVT LWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLS+PDAVMGNPK
+Sbjct  1    MVHLTPEEKNAVTTLWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSSPDAVMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGL HLDNLKGTFA LSELHCDKLHVDPENF+LLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLGAFSDGLNHLDNLKGTFAQLSELHCDKLHVDPENFKLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPQVQAAYQKVVAGVANALAHKYH  147
+
+
+
+
+>RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; AltName: Full=Hemoglobin beta chain [Pithecia pithecia]
+Sequence ID: Q6WN27.3 Length: 147
+Range 1: 1 to 147
+
+Score:289 bits(739), Expect:3e-101, 
+Method:Compositional matrix adjust., 
+Identities:141/147(96%), Positives:143/147(97%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLT EEK+AVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLS+PDAVM NPK
+Sbjct  1    MVHLTGEEKAAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSSPDAVMNNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGLAHLDNLKGTFA LSELHCDKLHVDPENFRLLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLGAFSDGLAHLDNLKGTFAQLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPQVQAAYQKVVAGVANALAHKYH  147
+
+
+
+
+>RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; AltName: Full=Hemoglobin beta chain [Lagothrix lagotricha]
+Sequence ID: Q6WN25.3 Length: 147
+Range 1: 1 to 147
+
+Score:289 bits(739), Expect:3e-101, 
+Method:Compositional matrix adjust., 
+Identities:141/147(96%), Positives:143/147(97%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLT EEK+AVTALWGKVNVDEVGGEALGRLLVVYPWTQRFF+SFGDLSTPDAVM NPK
+Sbjct  1    MVHLTGEEKAAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFDSFGDLSTPDAVMSNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGLAHLDNLKGTFA LSELHCDKLHVDPENFRLLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLGAFSDGLAHLDNLKGTFAQLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPQVQAAYQKVVAGVANALAHKYH  147
+
+
+
+
+
+
+
+		
+
+

@@ -1,0 +1,11 @@
+Accession,Protein,Organism,Query cover,Identity,E-value,Meaning
+P68871.2,Hemoglobin subunit beta,Homo sapiens,100%,100.00%,6e-106,"Human beta globin. Matches the query exactly, confirming its identity."
+P02024.2,Hemoglobin subunit beta,Gorilla gorilla gorilla,100%,99.32%,2e-105,Same protein in gorilla; almost identical.
+P19885.2,Hemoglobin subunit beta,Colobus polykomos,100%,95.92%,4e-102,Same protein in an Old World monkey; highly conserved.
+Q6WN22.3,Hemoglobin subunit beta,Ateles paniscus,100%,95.92%,2e-101,Same protein in a New World monkey (spider monkey).
+P68232.2,Hemoglobin subunit beta,Ateles geoffroyi,100%,95.92%,3e-101,Same protein in another spider monkey species.
+P68222.2,Hemoglobin subunit beta,Macaca fuscata fuscata,100%,95.24%,3e-101,Same protein in Japanese macaque.
+Q6WN27.3,Hemoglobin subunit beta,Pithecia pithecia,100%,95.92%,3e-101,Same protein in a saki monkey.
+Q6WN25.3,Hemoglobin subunit beta,Lagothrix lagotricha,100%,95.92%,3e-101,Same protein in a woolly monkey.
+Q6WN28.3,Hemoglobin subunit beta,Callithrix jacchus,100%,96.60%,6e-101,Same protein in common marmoset.
+P67821.3,Hemoglobin subunit beta,Sapajus apella,100%,95.24%,1e-100,Same protein in a capuchin monkey.
